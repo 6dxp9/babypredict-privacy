@@ -1,0 +1,543 @@
+
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BabyPredict | Privacy Policy</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #F5EBDD;
+  color: #453448;
+  font-family: Georgia, Arial, sans-serif;
+  line-height: 1.8;
+}
+
+header {
+  text-align: center;
+  padding: 45px 20px;
+  background: #FFF9F2;
+  border-bottom: 2px solid #B08D57;
+}
+
+h1 {
+  color: #8C6A36;
+  font-size: 38px;
+  margin: 0;
+}
+
+h2 {
+  color: #8C6A36;
+  margin-top: 30px;
+}
+
+h3 {
+  color: #453448;
+}
+
+.subtitle {
+  color: #8C6A36;
+  font-size: 16px;
+}
+
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #FFFFFF;
+  border: 1px solid #D9C6A5;
+  border-radius: 20px;
+}
+
+a {
+  color: #8C6A36;
+  overflow-wrap: anywhere;
+}
+
+nav {
+  text-align: center;
+  margin: 20px;
+}
+
+nav a {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 24px;
+  border: 1px solid #B08D57;
+  border-radius: 25px;
+  text-decoration: none;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #D9C6A5;
+  margin: 45px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8C6A36;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  main {
+    margin: 15px;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>BabyPredict</h1>
+  <p class="subtitle">
+    Cele mai frumoase povești încep cu o bătaie de inimă.
+  </p>
+  <p>Privacy Policy | Politica de confidențialitate</p>
+</header>
+
+<nav>
+  <a href="#romanian">Română</a>
+  <a href="#english">English</a>
+</nav>
+
+<main>
+
+<section id="romanian">
+
+<h2>Politica de confidențialitate</h2>
+
+<p>Ultima actualizare: 17 decembrie 2026</p>
+
+<p>
+BabyPredict este o aplicație mobilă dezvoltată de
+POPA DENIS FLORIN, România.
+Această politică explică modul în care sunt
+prelucrate datele atunci când utilizați aplicația.
+</p>
+
+<h3>1. Date introduse în aplicație</h3>
+
+<p>
+Pentru efectuarea calculelor, aplicația permite
+introducerea următoarelor informații:
+</p>
+
+<ul>
+  <li>Data nașterii mamei;</li>
+  <li>Data nașterii tatălui;</li>
+  <li>Data estimată a concepției.</li>
+</ul>
+
+<p>
+Aceste informații sunt utilizate pentru efectuarea
+calculelor direct pe dispozitivul utilizatorului.
+Aplicația nu necesită crearea unui cont.
+Dezvoltatorul nu transmite aceste date către
+un server propriu sau către Google AdMob.
+</p>
+
+<h3>2. Stocarea locală</h3>
+
+<p>
+Istoricul calculelor este stocat local pe dispozitiv,
+pentru a permite consultarea rezultatelor anterioare.
+Utilizatorii pot șterge înregistrările din istoricul
+aplicației.
+</p>
+
+<p>
+Datele sunt păstrate local până la ștergerea lor,
+înlocuirea înregistrărilor vechi sau eliminarea
+datelor aplicației. Sistemul de operare poate
+gestiona copii de siguranță conform propriilor setări.
+</p>
+
+<h3>3. Publicitate și Google AdMob</h3>
+
+<p>
+BabyPredict utilizează Google AdMob pentru
+afișarea reclamelor.
+Google și partenerii săi publicitari pot prelucra
+informații precum:
+</p>
+
+<ul>
+  <li>Identificatori publicitari și ai dispozitivului;</li>
+  <li>Adresa IP și locația aproximativă;</li>
+  <li>Informații despre dispozitiv și sistemul de operare;</li>
+  <li>Interacțiuni cu reclamele;</li>
+  <li>Date de diagnostic și performanță.</li>
+</ul>
+
+<p>
+Aceste informații pot fi utilizate pentru furnizarea,
+personalizarea și măsurarea publicității,
+prevenirea fraudelor și securitatea serviciilor,
+în funcție de consimțământ și legislația aplicabilă.
+</p>
+
+<p>
+Mai multe informații sunt disponibile la:
+</p>
+
+<p>
+<a href="https://policies.google.com/privacy">
+Politica de confidențialitate Google
+</a>
+</p>
+
+<p>
+<a href="https://policies.google.com/technologies/partner-sites">
+Cum utilizează Google informațiile din aplicațiile partenere
+</a>
+</p>
+
+<h3>4. Consimțământ și GDPR</h3>
+
+<p>
+În regiunile în care legislația impune acest lucru,
+inclusiv Spațiul Economic European, Regatul Unit
+și Elveția, aplicația utilizează mecanismul
+Google User Messaging Platform pentru
+gestionarea consimțământului publicitar.
+</p>
+
+<p>
+Publicitatea personalizată și accesarea
+identificatorilor în scopuri publicitare sunt
+supuse consimțământului atunci când acesta
+este obligatoriu.
+Utilizatorii își pot retrage sau modifica
+consimțământul prin opțiunile de confidențialitate
+disponibile în aplicație, atunci când sunt necesare.
+</p>
+
+<h3>5. Temeiurile prelucrării</h3>
+
+<p>
+Datele introduse sunt utilizate pentru furnizarea
+funcționalității solicitate de utilizator.
+Prelucrarea publicitară se bazează pe consimțământ
+atunci când acesta este necesar sau pe alte
+temeiuri legale aplicabile, după caz.
+</p>
+
+<h3>6. Transferuri internaționale</h3>
+
+<p>
+Furnizorii de servicii publicitare pot prelucra
+date în alte țări, în conformitate cu propriile
+politici și mecanisme legale de protecție a datelor.
+</p>
+
+<h3>7. Drepturile utilizatorilor</h3>
+
+<p>
+În condițiile legislației aplicabile, utilizatorii
+pot beneficia de dreptul de acces, rectificare,
+ștergere, restricționare, portabilitate, opoziție
+și retragere a consimțământului.
+</p>
+
+<p>
+Pentru solicitări privind confidențialitatea,
+utilizatorii pot contacta dezvoltatorul.
+De asemenea, aceștia au dreptul de a depune
+o plângere la autoritatea competentă pentru
+protecția datelor.
+</p>
+
+<p>
+În România:
+<a href="https://www.dataprotection.ro/">
+Autoritatea Națională de Supraveghere a
+Prelucrării Datelor cu Caracter Personal
+</a>.
+</p>
+
+<h3>8. Confidențialitatea minorilor</h3>
+
+<p>
+BabyPredict este destinată în principal
+utilizatorilor adulți și nu este concepută
+special pentru copii.
+Dezvoltatorul nu solicită în mod intenționat
+date personale direct de la copii.
+</p>
+
+<h3>9. Caracterul recreativ al aplicației</h3>
+
+<p>
+BabyPredict este destinată exclusiv divertismentului.
+Metodele utilizate pentru estimarea sexului
+copilului nu sunt validate științific.
+Rezultatele și indicii afișați nu reprezintă
+probabilități medicale demonstrate.
+</p>
+
+<p>
+Aplicația nu oferă diagnostic, consultații
+sau recomandări medicale și nu înlocuiește
+investigațiile efectuate de specialiști.
+</p>
+
+<h3>10. Modificarea politicii</h3>
+
+<p>
+Această politică poate fi actualizată pentru
+a reflecta modificările aplicației, ale
+serviciilor utilizate sau ale legislației.
+Versiunea actualizată va fi publicată pe
+această pagină.
+</p>
+
+<h3>11. Contact</h3>
+
+<p>
+<strong>Dezvoltator:</strong> POPA DENIS FLORIN
+</p>
+
+<p>
+<strong>Țară:</strong> România
+</p>
+
+<p>
+<strong>E-mail:</strong>
+<a href="mailto:denis.kamikaze96@gmail.com">
+denis.kamikaze96@gmail.com
+</a>
+</p>
+
+</section>
+
+<hr>
+
+<section id="english" lang="en">
+
+<h2>Privacy Policy</h2>
+
+<p>Last updated: December 17, 2026</p>
+
+<p>
+BabyPredict is a mobile application developed by
+POPA DENIS FLORIN, Romania.
+This Privacy Policy explains how information
+is processed when you use the application.
+</p>
+
+<h3>1. Information entered into the application</h3>
+
+<p>
+The application allows users to enter:
+</p>
+
+<ul>
+  <li>The mother's date of birth;</li>
+  <li>The father's date of birth;</li>
+  <li>The estimated date of conception.</li>
+</ul>
+
+<p>
+This information is used to perform calculations
+directly on the user's device.
+The application does not require an account.
+The developer does not transmit these dates
+to a proprietary server or to Google AdMob.
+</p>
+
+<h3>2. Local storage</h3>
+
+<p>
+Calculation history is stored locally on the
+user's device to allow access to previous results.
+Users can delete individual history records
+within the application.
+</p>
+
+<p>
+Information remains stored locally until deleted,
+replaced by newer records, or removed with the
+application's data. Operating system backups
+may be managed according to device settings.
+</p>
+
+<h3>3. Advertising and Google AdMob</h3>
+
+<p>
+BabyPredict uses Google AdMob to display advertisements.
+Google and its advertising partners may process
+information including:
+</p>
+
+<ul>
+  <li>Advertising and device identifiers;</li>
+  <li>IP address and approximate location;</li>
+  <li>Device and operating system information;</li>
+  <li>Advertising interactions;</li>
+  <li>Diagnostic and performance information.</li>
+</ul>
+
+<p>
+This information may be used for advertising
+delivery, personalization, measurement,
+fraud prevention and security, depending on
+user consent and applicable law.
+</p>
+
+<p>
+For additional information, please visit:
+</p>
+
+<p>
+<a href="https://policies.google.com/privacy">
+Google Privacy Policy
+</a>
+</p>
+
+<p>
+<a href="https://policies.google.com/technologies/partner-sites">
+How Google uses information from partner applications
+</a>
+</p>
+
+<h3>4. Consent and GDPR</h3>
+
+<p>
+Where required by applicable regulations,
+including in the European Economic Area,
+the United Kingdom and Switzerland,
+the application uses Google's User Messaging
+Platform to manage advertising consent.
+</p>
+
+<p>
+Personalized advertising and access to
+identifiers for advertising purposes are
+subject to consent where legally required.
+Users can withdraw or modify their consent
+through the application's privacy options
+where required.
+</p>
+
+<h3>5. Legal bases for processing</h3>
+
+<p>
+Information entered by users is processed
+to provide the requested application functionality.
+Advertising-related processing relies on consent
+where required or other applicable legal bases,
+as appropriate.
+</p>
+
+<h3>6. International data transfers</h3>
+
+<p>
+Advertising service providers may process
+information in other countries in accordance
+with their respective privacy policies and
+applicable data protection safeguards.
+</p>
+
+<h3>7. User rights</h3>
+
+<p>
+Subject to applicable law, users may have
+rights of access, correction, deletion,
+restriction, portability, objection and
+withdrawal of consent.
+</p>
+
+<p>
+Users may contact the developer regarding
+privacy-related requests. They also have
+the right to lodge a complaint with a
+competent data protection authority.
+</p>
+
+<p>
+Romanian supervisory authority:
+<a href="https://www.dataprotection.ro/">
+National Supervisory Authority for Personal
+Data Processing
+</a>.
+</p>
+
+<h3>8. Children's privacy</h3>
+
+<p>
+BabyPredict is primarily intended for adults
+and is not specifically designed for children.
+The developer does not intentionally request
+personal information directly from children.
+</p>
+
+<h3>9. Entertainment purposes</h3>
+
+<p>
+BabyPredict is intended solely for entertainment.
+The methods used to predict a baby's sex
+are not scientifically validated.
+Displayed results and prediction indices
+do not represent medically established
+probabilities.
+</p>
+
+<p>
+The application does not provide medical
+diagnosis, advice or consultation and is not
+a substitute for professional medical examinations.
+</p>
+
+<h3>10. Changes to this policy</h3>
+
+<p>
+This Privacy Policy may be updated to reflect
+changes to the application, third-party services
+or applicable legislation.
+The updated version will be published on this page.
+</p>
+
+<h3>11. Contact information</h3>
+
+<p>
+<strong>Developer:</strong> POPA DENIS FLORIN
+</p>
+
+<p>
+<strong>Country:</strong> Romania
+</p>
+
+<p>
+<strong>Email:</strong>
+<a href="mailto:denis.kamikaze96@gmail.com">
+denis.kamikaze96@gmail.com
+</a>
+</p>
+
+</section>
+
+</main>
+
+<footer>
+  &copy; 2026 BabyPredict — POPA DENIS FLORIN
+  <br>
+  All rights reserved.
+</footer>
+
+</body>
+</html>
